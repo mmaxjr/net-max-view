@@ -1,0 +1,20 @@
+[project]
+name = "net-max-view"
+version = "0.1.0"
+description = "Visualizador de topologia de rede a partir de tráfego capturado com pyshark"
+requires-python = ">=3.9"
+dependencies = [
+    "pyshark>=0.6",
+    "networkx>=3.0",
+    "pyvis>=0.3",
+]
+
+[project.scripts]
+net-max-view = "net_max_view.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["net_max_view*"]
